@@ -19,7 +19,7 @@ const AdminLogin = () => {
         console.log(details);
         const {email, password} = details
 
-        axios.post(`https://houseserver.onrender.com/login`, {email, password}) 
+        axios.post(`https://dreamlogin-tyxb.onrender.com/login`, {email, password}) 
         .then((res)=>{
           console.log(res.data);
           setToken(res.data.token)

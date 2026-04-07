@@ -14,7 +14,7 @@ const SendBooking = () => {
   const submitHandler = (e)=>{
    e.preventDefault()
    console.log(booking);
-   axios.post(`https://houseserver.onrender.com/booking`, booking)
+   axios.post(`https://dreamlogin-tyxb.onrender.com/booking`, booking)
        .then((res)=> {
         console.log(res.data);
         navigate(`/purchase/${houseId}`)        

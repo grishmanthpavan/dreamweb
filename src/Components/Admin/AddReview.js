@@ -14,7 +14,7 @@ const AddReview = () => {
     e.preventDefault()
     console.log(review)
 
-    axios.post(`https://houseserver.onrender.com/reviews`, review)
+    axios.post(`https://dreamlogin-tyxb.onrender.com/reviews`, review)
       .then((res) => {
        alert(' Your Review saved');
       })

@@ -8,7 +8,7 @@ const HouseDetails = () => {
     const {id} = useParams()
     const[house, setHouse] = useState({})
     useEffect(()=>{
-        axios.get(`https://houseserver.onrender.com/house/${id}`)
+        axios.get(`https://dreamlogin-tyxb.onrender.com/${id}`)
         .then((res)=> setHouse(res.data))
         .catch((err) => console.log(err)
         )

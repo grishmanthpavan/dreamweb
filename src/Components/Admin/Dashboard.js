@@ -10,7 +10,7 @@ const Dashboard = () => {
   const navigate = useNavigate()
 
  useEffect(() => {
-  axios.get(`https://houseserver.onrender.com/dashboard`,{
+  axios.get(`https://dreamlogin-tyxb.onrender.com/dashboard`,{
     headers:{
       'x-auth-token' : token
     }

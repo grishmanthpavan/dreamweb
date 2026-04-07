@@ -7,7 +7,7 @@ const House = () => {
   const[houses, sethouses] = useState([])
   const[category, setCategory] = useState('')
   useEffect(()=>{
-    axios.get(`https://houseserver.onrender.com/house`)
+    axios.get(`https://dreamlogin-tyxb.onrender.com/house`)
     .then((res=>{
       if(category === '') {
          sethouses(res.data);

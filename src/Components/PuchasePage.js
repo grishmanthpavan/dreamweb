@@ -14,7 +14,7 @@ const PurchasePage = () => {
 
     if (!id) return;
 
-    axios.get(`https://houseserver.onrender.com/house/${id}`)
+    axios.get(`https://dreamlogin-tyxb.onrender.com/house/${id}`)
       .then((res) => {
         setHouse(res.data);
       })
